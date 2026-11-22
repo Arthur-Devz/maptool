@@ -1,0 +1,15 @@
+{
+  "name": "terrain_xyz",
+  "type": "module",
+  "version": "0.1.0",
+  "files": [
+    "terrain_xyz_bg.wasm",
+    "terrain_xyz.js",
+    "terrain_xyz.d.ts"
+  ],
+  "main": "terrain_xyz.js",
+  "types": "terrain_xyz.d.ts",
+  "sideEffects": [
+    "./snippets/*"
+  ]
+}
